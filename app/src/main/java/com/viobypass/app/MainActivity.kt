@@ -154,7 +154,7 @@ class MainActivity : Activity() {
             textSize = 15f
             setTextColor(Color.WHITE)
             setHintTextColor(Color.GRAY)
-            singleLine = true
+            setSingleLine(true)
             inputType = InputType.TYPE_CLASS_TEXT or
                 InputType.TYPE_TEXT_VARIATION_URI
             setPadding(dp(16), dp(17), dp(16), dp(17))
